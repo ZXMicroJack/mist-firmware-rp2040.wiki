@@ -6,3 +6,6 @@ A200T single - as above but with mist-zx3-a200t-mb2-XXXX.zip
 A35T dual - mist-zx3-a35t-mb2-XXX.zip onto SD, and run UPG2MIST.TAP.  Start ZXTRES.BIT (0 bit file) to start ZXTRES mode.
 
 And run UPG2MIST.TAP -  a wonderfully helpful migration script written by our very own Inacio....  Thanks, man!
+
+If all is successful, you should see this at the end of the process. 
+![IMG_20240320_193305_197](https://github.com/ZXMicroJack/mist-firmware-rp2040/assets/99760421/5ba046c2-59f5-4401-8b37-eb29649cee8a)
