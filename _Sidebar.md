@@ -1,4 +1,4 @@
-## **Mist-Firmware-rp2040 Wiki**
+### **Mist-Firmware-rp2040 Wiki**
 
 Installation
 
