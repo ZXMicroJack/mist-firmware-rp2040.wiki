@@ -8,6 +8,8 @@
 ## Development
 [DB9 Pin reflections](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Migration-from-old-ZX3-firmware-to-new-MiST-firmware)
 
+[Solution-for-direct-mode-SD-access-SS4](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Solution-for-direct-mode-SD-access-SS4)
+
 ## Mist Cores
 
 Miscelaneous
