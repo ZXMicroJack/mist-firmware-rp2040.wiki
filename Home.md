@@ -1,1 +1,1 @@
-### Welcome to the mist-firmware-rp2040 wiki!
+# Welcome to the mist-firmware-rp2040 wiki!
