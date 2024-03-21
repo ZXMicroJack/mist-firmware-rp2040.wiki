@@ -1,1 +1,1 @@
-Sidebar text
+# **Mist-Firmware-rp2040 Wiki**
