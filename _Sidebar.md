@@ -1,5 +1,11 @@
 ### **Mist-Firmware-rp2040 Wiki**
 
-Installation
+Installation/Upgrade
+
+Development
 
 Mist Cores
+
+Miscelaneous
+
+
