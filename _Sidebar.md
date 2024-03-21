@@ -2,6 +2,7 @@
 
 ## How to...
 [Migrate from old ZX3 firmware](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Migration-from-old-ZX3-firmware-to-new-MiST-firmware)
+
 [RP2040 Port of mist‐firmware](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/RP2040-Port-of-mist%E2%80%90firmware)
 
 ## Development
