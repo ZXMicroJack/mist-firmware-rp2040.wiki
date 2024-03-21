@@ -2,9 +2,10 @@
 
 ## [Migration process](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Migration-from-old-ZX3-firmware-to-new-MiST-firmware)
 
-Development
+## Development
+[DB9 Pin reflections](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Migration-from-old-ZX3-firmware-to-new-MiST-firmware)
 
-Mist Cores
+## Mist Cores
 
 Miscelaneous
 
