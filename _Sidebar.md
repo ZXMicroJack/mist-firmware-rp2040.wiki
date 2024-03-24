@@ -13,7 +13,7 @@
 ## Mist Cores (ported to ZXTres)
 (soon)
 
-## Releases 
+## Pre-Releases / Releases 
 [Pre-releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/tags)
 [Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases)
 
