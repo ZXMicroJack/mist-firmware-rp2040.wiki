@@ -15,5 +15,5 @@
 
 ## Releases 
 [Pre-releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/tags)
-[Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/RP2040-Port-of-mist%E2%80%90firmware)
+[Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases)
 
