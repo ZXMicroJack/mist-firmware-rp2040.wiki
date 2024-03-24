@@ -10,7 +10,7 @@
 
 [ZX3-files-vs-BIT-files](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/ZX3-files-vs-BIT-files)
 
-## Mist Cores
+## Mist Cores (ported to ZXTres)
 (soon)
 
 ## Releases
