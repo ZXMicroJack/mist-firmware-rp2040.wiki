@@ -13,6 +13,7 @@
 ## Mist Cores (ported to ZXTres)
 (soon)
 
-## Releases
-[RP2040 Port of mist‐firmware](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/RP2040-Port-of-mist%E2%80%90firmware)
+## Releases 
+[Pre-releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/tags)
+[Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/RP2040-Port-of-mist%E2%80%90firmware)
 
