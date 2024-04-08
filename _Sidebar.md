@@ -20,4 +20,4 @@
 ## Pre-Releases / Releases 
 [Pre-Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/tags)
 [Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases)
-
+[Files in release / version numbers](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Files-in-a-release---version-numbers)
