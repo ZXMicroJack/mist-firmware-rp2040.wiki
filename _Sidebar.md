@@ -5,6 +5,8 @@
 
 [Which board do I have single or dual?](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Which-board-do-I-have%3F)
 
+[Upgrade my firmware](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Upgrading-Firmware)
+
 ## Development
 [DB9 Pin reflections](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Migration-from-old-ZX3-firmware-to-new-MiST-firmware)
 
