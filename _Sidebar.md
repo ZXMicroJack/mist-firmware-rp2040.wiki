@@ -21,3 +21,9 @@
 [Pre-Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/tags)
 [Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases)
 [Files in release / version numbers](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Files-in-a-release---version-numbers)
+
+## Picosynth disaster recovery
+
+[Lookup tables and soundfonts for midi](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Picosynth-soundfonts-and-lookup-tables-%E2%80%90-files-%E2%80%90-disaster-recovery-only)
+
+
