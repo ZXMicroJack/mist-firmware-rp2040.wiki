@@ -12,7 +12,7 @@ Select Update....
 
 Then copy the appropriate .UF2 file to the drive that appears on your laptop.
 
-this will be mistusb-v2.xxxx.uf2 for Neptuno users
+This will be mistusb-v2.xxxx.uf2 for Neptuno users, and mistusbxilinx-v2.xxxx.uf2 for ZXTres users.
 
 
 # For people with dual boards
