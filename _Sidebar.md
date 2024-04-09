@@ -7,6 +7,8 @@
 
 [Upgrade my firmware](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Upgrading-Firmware)
 
+[How to check which way the switch is without dismantling the unit.](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Checking-orientation-of-USB-switch-on-dual-MBs.)
+
 ## Development
 [DB9 Pin reflections](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Migration-from-old-ZX3-firmware-to-new-MiST-firmware)
 
