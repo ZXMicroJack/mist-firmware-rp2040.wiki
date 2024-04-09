@@ -7,7 +7,7 @@ Dual CPU board has all the same components as the single, but it has an extra RP
 
 ![image](https://github.com/ZXMicroJack/mist-firmware-rp2040/assets/99760421/06fc0d38-e014-42c5-96de-bd8f39149763)
 
-On movement to MiST firmware, the software design changed, and it was better to have the switch pointed to the right, as USB is now handled on the right CPU.  When using a Dual CPU with MiST software, make sure this switch is to the right.  (How to check which way the switch is without dismantling)[https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Checking-orientation-of-USB-switch-on-dual-MBs.]
+On movement to MiST firmware, the software design changed, and it was better to have the switch pointed to the right, as USB is now handled on the right CPU.  When using a Dual CPU with MiST software, make sure this switch is to the right.  [How to check which way the switch is without dismantling the unit.](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Checking-orientation-of-USB-switch-on-dual-MBs.)
 
 # How to tell which one I have without dismantling my unit.
 
