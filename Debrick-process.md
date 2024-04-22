@@ -43,11 +43,11 @@ Grab a USB-A to USB-A cable, hold the BOOTSEL button, and plug to the USB, waiti
 - common/ct2mgm8ba.uf2
 - common/ct8mgm.uf2
 - common/luttables2.uf2
-- neptuno/mistusb.uf2
+- zx3mb1/mistusbxilinx.uf2
 
 ## For Neptuno / Neptuno+
 
 - common/ct2mgm8ba.uf2
 - common/ct8mgm.uf2
 - common/luttables2.uf2
-- zx3mb1/mistusbxilinx.uf2
+- neptuno/mistusb.uf2
