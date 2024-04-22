@@ -1,5 +1,9 @@
 First take latest release (v2.3 at time of writing), and download the file debrick-0203.zip.
 
+[Releases are here](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases)
+
+[Which board do I have single or dual?](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Which-board-do-I-have%3F)
+
 # Dual Middleboards
 
 ```
