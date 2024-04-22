@@ -11,6 +11,8 @@
 
 [Frequently Asked Questions](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Frequently-Asked-Questions)
 
+[Debrick my board](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Debrick-process)
+
 
 ## Development
 [DB9 Pin reflections](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Migration-from-old-ZX3-firmware-to-new-MiST-firmware)
