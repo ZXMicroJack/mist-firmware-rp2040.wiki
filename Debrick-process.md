@@ -1,6 +1,6 @@
-Dual Middleboards
-
 First take latest release (v2.3 at time of writing), and download the file debrick-0203.zip.
+
+# Dual Middleboards
 
 ```
   +------------------------------------------+
@@ -22,25 +22,28 @@ First take latest release (v2.3 at time of writing), and download the file debri
 First make sure the SWITCH is switched to the left, fit the top board, grab a USB-A to USB-A cable, hold the BOOTSEL button, and plug to the USB, waiting for a drive to appear on your PC.  Copy *zx3mb2/rp2usb/rp2u-bootstrap.uf2* to the drive.  When the drive disappears, the firmware is written, repeat the process, powering down, then powering up while holding BOOTSEL button for *zx3mb2/rp2usb/rp2u-signed.uf2*.
 
 Remove the top board, and switch the SWITCH to the right, fit the top board, and repeat the above process for the following files:
+- common/ct2mgm8ba.uf2
+- common/ct8mgm.uf2
+- common/luttables2.uf2
 - zx3mb2/rp2midi/rp2m-bootstrap.uf2
+- zx3mb2/rp2midi/rp2m-signed.uf2
 
+# Single middleboards
 
+(all Neptuno, Neptuno+, are all singles)
 
+Grab a USB-A to USB-A cable, hold the BOOTSEL button, and plug to the USB, waiting for a drive to appear on your PC.  Copy the first file in the list below to the drive.  When the drive disappears, the firmware is written, repeat the process, powering down, then powering up while holding BOOTSEL button for the next file until all files are copied.
 
+## For ZXTres single middleboard
 
+- common/ct2mgm8ba.uf2
+- common/ct8mgm.uf2
+- common/luttables2.uf2
+- neptuno/mistusb.uf2
 
+## For Neptuno / Neptuno+
 
-
-
-
-Switch to left, usb a to usb a cable
-
-Hold button, and copy one file from rp2usb to the drive that appears.
-
-Repeat for all files in rp2usb
-
-Switch to right repeat process for rp2midi.
-
-https://drive.google.com/file/d/10e9suHkPa9Fsi3Ibg2-sBV2TRC52a1Iq/view?usp=drivesdk
-
-In there should be a bunch of files to copy to your sd card
+- common/ct2mgm8ba.uf2
+- common/ct8mgm.uf2
+- common/luttables2.uf2
+- zx3mb1/mistusbxilinx.uf2
