@@ -23,6 +23,8 @@
 
 [ZX3-files-vs-BIT-files](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/ZX3-files-vs-BIT-files)
 
+[JTAG mode for MiST cores](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/JTAG-mode-for-developers)
+
 ## Mist Cores (ported to ZXTres)
 (soon)
 
