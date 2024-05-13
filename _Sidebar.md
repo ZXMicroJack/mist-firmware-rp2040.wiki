@@ -25,6 +25,7 @@
 
 [JTAG mode for MiST cores](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/JTAG-mode-for-developers)
 
+[ZXT format](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/ZXT-format-(Josemanu's-idea-not-mine))
 ## Mist Cores (ported to ZXTres)
 (soon)
 
