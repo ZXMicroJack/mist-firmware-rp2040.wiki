@@ -15,7 +15,7 @@
 
 
 ## Development
-[DB9 Pin reflections](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Migration-from-old-ZX3-firmware-to-new-MiST-firmware)
+[DB9 Pin reflections](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Pin-reflections-for-DB9-joystick)
 
 [ZXUno pin reflections and MiST signals](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Pin-reflections-for-ZXUno-)
 
