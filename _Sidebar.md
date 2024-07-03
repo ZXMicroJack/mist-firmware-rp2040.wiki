@@ -17,6 +17,8 @@
 ## Development
 [DB9 Pin reflections](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Migration-from-old-ZX3-firmware-to-new-MiST-firmware)
 
+[ZXUno pin reflections and MiST signals](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Pin-reflections-for-ZXUno-)
+
 [Making USB joypads work in legacy cores](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Making-USB-joypads-work-in-legacy-mode.)
 
 [Solution-for-direct-mode-SD-access-SS4](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Solution-for-direct-mode-SD-access-SS4)
