@@ -2,12 +2,15 @@ Some of the ZXtres / Neptuno hardware is not directly accessible from the firmwa
 
 This is done in verilog
 
+```
 assign joy_clk = xjoy_clk;
 assign joy_load_n = xjoy_load_n;
 assign xjoy_data = joy_data;
+```
 
 And on the top level design file...
 
+```
 module zx3top(
 .....
   // DB9 data
@@ -19,9 +22,11 @@ module zx3top(
   output wire xjoy_data
 ...
 )
+```
 
 in XDC
 
+```
 #Joystick
 set_property PACKAGE_PIN V2 [get_ports joy_clk]
 set_property IOSTANDARD LVCMOS33 [get_ports joy_clk]
@@ -35,5 +40,5 @@ set_property PACKAGE_PIN AA4 [get_ports xjoy_load_n]
 set_property IOSTANDARD LVCMOS33 [get_ports xjoy_load_n]
 set_property PACKAGE_PIN AA6 [get_ports xjoy_data]
 set_property IOSTANDARD LVCMOS33 [get_ports xjoy_data]
-
+```
 
