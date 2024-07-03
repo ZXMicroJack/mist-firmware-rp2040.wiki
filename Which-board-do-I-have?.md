@@ -39,18 +39,8 @@ Key for this version is: v2.M XXX,
 where M => minor version
       XXX => X for Xilinx A for Altera, followed by MB1 for single CPU, and MB2 for dual CPU, and N+ for Neptuno+ builds.
 
-All Altera based boards (for Neptuno / + will be singles).
+All Altera based boards (for Neptuno / + will be singles), also ZXUno+ boards.
 
 The future deployment of devices will be with a Single device, unless with a matrix keyboard, which will then use one of the CPUs for keyboard scanning.  However, all builds will be maintained for as long as the hardware exists.
-
-
-
-
-
-
-
-
-
-
 
 
