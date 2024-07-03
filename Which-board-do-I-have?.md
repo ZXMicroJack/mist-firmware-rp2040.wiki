@@ -1,7 +1,12 @@
 # A question that gets asked frequently is the Dual vs Single CPU board.
 
 Single CPU board has one RP2040 device, and was the initial middle board provided to developers.  This is shaped like a midi board on the ZXUno.
+
 ![image](https://github.com/ZXMicroJack/mist-firmware-rp2040/assets/99760421/5321c169-8bb8-400b-82d2-57c46bd5384f)
+
+Also there's another "middle" board for the ZXUno+ shown below:
+
+![image](https://github.com/ZXMicroJack/mist-firmware-rp2040/assets/99760421/41cc9bf9-82b0-4c6d-9910-18228d20354b)
 
 Dual CPU board has all the same components as the single, but it has an extra RP2040 device.  These were only sold for ZXTres, and were to be the de-facto .  This one is shaped more square, and it has a switch in the top left.  The earlier ZXTres firmware the USB and PS2 was handled by the left RP2040, and MIDI, fpga programming and everything else by the right CPU, and the switch was advised to be kept to the left hand side to allow USB to connect to the left CPU.
 
