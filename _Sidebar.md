@@ -13,11 +13,13 @@
 
 [Debrick my board](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Debrick-process)
 
+## MiSTLita (ZXUno+) Development specific
+[ZXUno pin reflections and MiST signals](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Pin-reflections-for-ZXUno-)
+
+[ZXUno development helpers](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/ZXUno--MistLita-development-features)
 
 ## Development
 [DB9 Pin reflections](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Pin-reflections-for-DB9-joystick)
-
-[ZXUno pin reflections and MiST signals](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Pin-reflections-for-ZXUno-)
 
 [Making USB joypads work in legacy cores](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Making-USB-joypads-work-in-legacy-mode.)
 
