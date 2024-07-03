@@ -57,7 +57,7 @@ For ZXUno+, place a pair of metal tweezers across the two pads under the text BO
 
 ## For ZXUno+
 
-- common/menu.uf2
+- zxuno_plus/menu.uf2
 - common/ct8mgm.uf2
 - common/luttables2.uf2
 - zxuno_plus/mistusbzx1.uf2
