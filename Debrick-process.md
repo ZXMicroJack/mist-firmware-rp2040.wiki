@@ -38,6 +38,9 @@ Remove the top board, and switch the SWITCH to the right, fit the top board, and
 
 Grab a USB-A to USB-A cable, hold the BOOTSEL button, and plug to the USB, waiting for a drive to appear on your PC.  Copy the first file in the list below to the drive.  When the drive disappears, the firmware is written, repeat the process, powering down, then powering up while holding BOOTSEL button for the next file until all files are copied.
 
+For ZXUno+, place a pair of metal tweezers across the two pads under the text BOOTSEL, then power up, when the USB MSD drive appears copy 
+[https://github.com/polhenarejos/pico-nuke/releases/download/v1.1/pico_nuke_pico_generic-1.1.uf2|pico_nuke_pico_generic-1.1.uf2], to erase the flash.  This step is optional, but avoids having to use the tweezer method repeatedly, as with no firmware, the rp2040 will boot to MSD every time, avoiding the fiddly process.
+
 ## For ZXTres single middleboard
 
 - common/ct2mgm8ba.uf2
@@ -51,3 +54,10 @@ Grab a USB-A to USB-A cable, hold the BOOTSEL button, and plug to the USB, waiti
 - common/ct8mgm.uf2
 - common/luttables2.uf2
 - neptuno/mistusb.uf2
+
+## For ZXUno+
+
+- common/menu.uf2
+- common/ct8mgm.uf2
+- common/luttables2.uf2
+- zxuno_plus/mistusbzx1.uf2
