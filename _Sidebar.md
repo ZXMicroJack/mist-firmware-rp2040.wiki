@@ -35,8 +35,12 @@
 
 ## Pre-Releases / Releases 
 [Pre-Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/tags)
+
 [Releases](https://github.com/ZXMicroJack/mist-firmware-rp2040/releases)
+
 [Files in release / version numbers](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Files-in-a-release---version-numbers)
+
+[SD card base files for each platform](https://drive.google.com/drive/folders/1Tq-DoO6OTHaaVWpsgU7sfTmWvt6N_D-C?usp=drive_link).
 
 ## Picosynth disaster recovery
 
