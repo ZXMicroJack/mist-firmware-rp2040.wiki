@@ -14,8 +14,21 @@ Then copy the appropriate .UF2 file to the drive that appears on your laptop.
 
 This will be mistusb-v2.xxxx.uf2 for Neptuno users, and mistusbxilinx-v2.xxxx.uf2 for ZXTres users.
 
+# For people with dual boards (firmware v2.9 and higher)
 
-# For people with dual boards
+Follow single board build procedure, but using rp2m-signed.uf2.
+
+To upgrade the USB cpu, copy RP2UAPP.BIN to the root of the SD card, then go to upgrade menu as above, then select "USB s/w ver. v2.x " item...
+
+![image](https://github.com/user-attachments/assets/59c5bd24-1e5d-4f7b-98ed-7f24fce6a3f4)
+
+Screen should then look like this:
+
+![image](https://github.com/user-attachments/assets/f7a55a40-bcdf-4ea4-8899-5460fcbe372f)
+
+When done, it should return back to the FW&Core menu.
+
+# For people with dual boards (firmware below v2.9)
 
 ![image](https://github.com/ZXMicroJack/mist-firmware-rp2040/assets/99760421/50c16955-9f86-4ac6-9311-5e5246f73a15)
 Select ZXTres mode.
