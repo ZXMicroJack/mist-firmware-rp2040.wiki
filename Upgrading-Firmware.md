@@ -22,11 +22,15 @@ To upgrade the USB cpu, copy RP2UAPP.BIN to the root of the SD card, then go to 
 
 ![image](https://github.com/user-attachments/assets/59c5bd24-1e5d-4f7b-98ed-7f24fce6a3f4)
 
+Confirm you want to upgrade...
+
+![image](https://github.com/user-attachments/assets/1a322188-abb0-41b2-bba5-35fe00a28aa3)
+
 Screen should then look like this:
 
 ![image](https://github.com/user-attachments/assets/f7a55a40-bcdf-4ea4-8899-5460fcbe372f)
 
-When done, it should return back to the FW&Core menu.
+When done, it should return back to the FW&Core menu.  This will take some time and will not give a progress update, so please be patient, or a brick is in the making.
 
 # For people with dual boards (firmware below v2.9)
 
