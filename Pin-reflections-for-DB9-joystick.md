@@ -42,3 +42,17 @@ set_property PACKAGE_PIN AA6 [get_ports xjoy_data]
 set_property IOSTANDARD LVCMOS33 [get_ports xjoy_data]
 ```
 
+In quartus
+
+```
+# joysticks in
+set_location_assignment PIN_AD4 -to joy_clk
+set_location_assignment PIN_AC4 -to joy_load
+set_location_assignment PIN_AD3 -to joy_data
+set_location_assignment PIN_A19 -to joy_select
+
+# joysticks from mb
+set_location_assignment PIN_AF4 -to joy_xclk
+set_location_assignment PIN_AE3 -to joy_xload
+set_location_assignment PIN_AF5 -to joy_xdata
+```
