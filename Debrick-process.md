@@ -23,6 +23,8 @@ First take latest release (v2.3 at time of writing), and download the file debri
   +------------------------------------------+
 ```
 
+## ZXTres only
+
 First make sure the SWITCH is switched to the left, fit the top board, grab a USB-A to USB-A cable, hold the BOOTSEL button, and plug to the USB, waiting for a drive to appear on your PC.  Copy *zx3mb2/rp2usb/rp2u-bootstrap.uf2* to the drive.  When the drive disappears, the firmware is written, repeat the process, powering down, then powering up while holding BOOTSEL button for *zx3mb2/rp2usb/rp2u-signed.uf2*.
 
 Remove the top board, and switch the SWITCH to the right, fit the top board, and repeat the above process for the following files:
@@ -31,6 +33,18 @@ Remove the top board, and switch the SWITCH to the right, fit the top board, and
 - common/luttables2.uf2
 - zx3mb2/rp2midi/rp2m-bootstrap.uf2
 - zx3mb2/rp2midi/rp2m-signed.uf2
+
+## Neptuno+ (matrix keyboard version only)
+
+First make sure the SWITCH is switched to the left, fit the top board, grab a USB-A to USB-A cable, hold the BOOTSEL button, and plug to the USB, waiting for a drive to appear on your PC.  Copy *neptuno_mb2/rp2usb/rp2u-bootstrap.uf2* to the drive.  When the drive disappears, the firmware is written, repeat the process, powering down, then powering up while holding BOOTSEL button for *neptuno_mb2/rp2usb/rp2u-signed.uf2*.
+
+Remove the top board, and switch the SWITCH to the right, fit the top board, and repeat the above process for the following files:
+- common/ct2mgm8ba.uf2
+- common/ct8mgm.uf2
+- common/luttables2.uf2
+- neptuno_mb2/rp2midi/rp2m-bootstrap.uf2
+- neptuno_mb2/rp2midi/rp2m-signed.uf2
+
 
 # Single middleboards
 
