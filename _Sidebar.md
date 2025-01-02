@@ -48,4 +48,6 @@
 
 [Lookup tables and soundfonts for midi](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Picosynth-soundfonts-and-lookup-tables-%E2%80%90-files-%E2%80%90-disaster-recovery-only)
 
+## Info only
 
+[PS/2 implementation](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/ps2-implementation)
