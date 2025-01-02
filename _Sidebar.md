@@ -50,4 +50,4 @@
 
 ## Info only
 
-[PS/2 implementation](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/ps2-implementation)
+[PS/2 implementation](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/PS-2-Implementation)
