@@ -51,3 +51,5 @@
 ## Info only
 
 [PS/2 implementation](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/PS-2-Implementation)
+
+W.I.P. [One-Card-For-All](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/One-Card-For-All)
