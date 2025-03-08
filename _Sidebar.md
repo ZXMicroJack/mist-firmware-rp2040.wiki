@@ -15,6 +15,8 @@
 
 [Remapping SELECT and START buttons to invoke menus](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Remapping-the-SELECT-and-START-buttons-to-invoke-menus.)
 
+[JAMMA connections and signals](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/JAMMA-boards)
+
 ## MiSTLita (ZXUno+) Development specific
 [ZXUno pin reflections and MiST signals](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Pin-reflections-for-ZXUno-)
 
