@@ -15,6 +15,7 @@ B            1P BTN1    22   |   Z    BTN1  2P  B
 A            1P BTN2    23   |   a    BTN2  2P  A
 X            1P BTN3    24   |   b    BTN3  2P  X
 Y            1P BTN4    25   |   c    BTN4  2P  Y
+SELECT       1P BTN5    26   |   d    BTN5  2P  SELECT
 ```
 
 These are mapped onto DB9 signals through the firmware.
