@@ -1,9 +1,10 @@
 in MIST.INI
 
-under [mist]
-
+under 
+```
+[mist]
 joy_key_map=xxxx,yy
-
+```
 where xxxx is the joypad mapping (see table below)
 and yy is the keyscan code from the following
 
@@ -32,12 +33,11 @@ R3    8000
 
 And under core name
 
+```
 [CORENAME]
 joystick_remap=00db,0000,xxxx,xxxx,xxxx ; for jamma joypad 1
 joystick_remap=00db,0001,xxxx,xxxx,xxxx ; for jamma joypad 2
+```
 
 where xxxx is one of the above joypad mappings.
 
-Where 
-
-No attempt is made to duplicate MiST firmware documentation.
