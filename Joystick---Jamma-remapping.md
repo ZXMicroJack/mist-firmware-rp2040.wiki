@@ -1,0 +1,43 @@
+in MIST.INI
+
+under [mist]
+
+joy_key_map=xxxx,yy
+
+where xxxx is the joypad mapping (see table below)
+and yy is the keyscan code from the following
+
+![image](https://github.com/user-attachments/assets/2fe2d042-b1a0-4bc9-b080-ae38fcc472e4)
+
+```
+Joypad padding
+--------------
+RIGHT 0001
+LEFT  0002
+DOWN  0004
+UP    0008
+BTN1  0010
+BTN2  0020
+BTN3  0040
+BTN4  0080
+X     0100
+Y     0200
+L     0400
+R     0800
+L2    1000
+R2    2000
+L3    4000
+R3    8000
+```
+
+And under core name
+
+[CORENAME]
+joystick_remap=00db,0000,xxxx,xxxx,xxxx ; for jamma joypad 1
+joystick_remap=00db,0001,xxxx,xxxx,xxxx ; for jamma joypad 2
+
+where xxxx is one of the above joypad mappings.
+
+Where 
+
+No attempt is made to duplicate MiST firmware documentation.
