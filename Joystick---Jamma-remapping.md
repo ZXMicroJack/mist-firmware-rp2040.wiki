@@ -8,6 +8,27 @@ joy_key_map=xxxx,yy
 where xxxx is the joypad mapping (see table below)
 and yy is the keyscan code from the following
 
+And under core name
+
+```
+[CORENAME]
+joystick_remap=00db,0000,xxxx,xxxx,xxxx ; for jamma joypad 1
+joystick_remap=00db,0001,xxxx,xxxx,xxxx ; for jamma joypad 2
+```
+
+where xxxx is one of the above joypad mappings.
+
+To swap the DB9 joypads (or JAMMA players) under `[MIST]` or `[CORENAME]` add the setting:
+```
+joystick_db9_swap=1
+```
+
+
+
+
+USB Key Scancodes
+-----------------
+
 ![image](https://github.com/user-attachments/assets/2fe2d042-b1a0-4bc9-b080-ae38fcc472e4)
 
 ```
@@ -29,19 +50,4 @@ L2    1000
 R2    2000
 L3    4000
 R3    8000
-```
-
-And under core name
-
-```
-[CORENAME]
-joystick_remap=00db,0000,xxxx,xxxx,xxxx ; for jamma joypad 1
-joystick_remap=00db,0001,xxxx,xxxx,xxxx ; for jamma joypad 2
-```
-
-where xxxx is one of the above joypad mappings.
-
-To swap the DB9 joypads (or JAMMA players) under `[MIST]` or `[CORENAME]` add the setting:
-```
-joystick_db9_swap=1
 ```
