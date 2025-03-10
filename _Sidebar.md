@@ -17,6 +17,8 @@
 
 [JAMMA connections and signals](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/JAMMA-boards)
 
+[JAMMA joypad remapping](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Joystick---Jamma-remapping)
+
 ## MiSTLita (ZXUno+) Development specific
 [ZXUno pin reflections and MiST signals](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Pin-reflections-for-ZXUno-)
 
