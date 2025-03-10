@@ -41,3 +41,7 @@ joystick_remap=00db,0001,xxxx,xxxx,xxxx ; for jamma joypad 2
 
 where xxxx is one of the above joypad mappings.
 
+To swap the DB9 joypads (or JAMMA players) under `[MIST]` or `[CORENAME]` add the setting:
+```
+joystick_db9_swap=1
+```
