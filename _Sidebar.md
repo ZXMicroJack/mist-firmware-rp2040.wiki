@@ -19,6 +19,8 @@
 
 [JAMMA joypad remapping](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Joystick---Jamma-remapping)
 
+[JAMMA/DB9/MEGADRIVE selection](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/DB9---Megadrive---Jamma)
+
 ## MiSTLita (ZXUno+) Development specific
 [ZXUno pin reflections and MiST signals](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/Pin-reflections-for-ZXUno-)
 
@@ -36,6 +38,9 @@
 [JTAG mode for MiST cores](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/JTAG-mode-for-developers)
 
 [ZXT format](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/ZXT-format-(Josemanu's-idea-not-mine))
+
+[JAMMA/DB9/MEGADRIVE modifications](https://github.com/ZXMicroJack/mist-firmware-rp2040/wiki/DB9---Megadrive---Jamma)
+
 ## Mist Cores (ported to ZXTres)
 (soon)
 
