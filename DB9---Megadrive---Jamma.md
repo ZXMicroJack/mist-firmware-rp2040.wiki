@@ -65,3 +65,9 @@ in XDC file for ZXTres
 set_property PACKAGE_PIN G1 [get_ports joy_select]
 set_property IOSTANDARD LVCMOS33 [get_ports joy_select]
 ```
+
+If your design contains the following statement in the `.xdc` file
+`set_property BITSTREAM.CONFIG.UNUSEDPIN Pullnone [current_design]`
+Then it is only needed to add the code for the MD6 button if you wish to utilise these buttons in the core.  For cores with only 1 fire button, it is not needed.
+
+If the above statement is not in the `.xdc` file and the JOY_SELECT pin is not used in the design, it will be pulled to 0V and the MD joypad will register the wrong signals.
