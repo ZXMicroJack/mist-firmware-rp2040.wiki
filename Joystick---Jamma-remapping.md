@@ -10,16 +10,16 @@ and yy is the USB HID keyscan code from the figure below.
 
 To remap joypad controls globally:
 ```
-joystick_remap=00db,0000,xxxx,xxxx,xxxx ; for jamma joypad 1
-joystick_remap=00db,0001,xxxx,xxxx,xxxx ; for jamma joypad 2
+joystick_remap=00db,0001,xxxx,xxxx,xxxx ; for jamma joypad 1
+joystick_remap=00db,0002,xxxx,xxxx,xxxx ; for jamma joypad 2
 ```
 
 or specific to a particular core, assuming CORENAME...
 
 ```
 [CORENAME]
-joystick_remap=00db,0000,xxxx,xxxx,xxxx ; for jamma joypad 1
-joystick_remap=00db,0001,xxxx,xxxx,xxxx ; for jamma joypad 2
+joystick_remap=00db,0001,xxxx,xxxx,xxxx ; for jamma joypad 1
+joystick_remap=00db,0002,xxxx,xxxx,xxxx ; for jamma joypad 2
 ```
 
 where xxxx is one of the above joypad mappings.
@@ -30,13 +30,13 @@ For example, a normal mapping would be:
 ;
 ;                                            a    b    sel  sta
 ; usb          vid  pid  rt   lt   dn   up   btn1 btn2 btn3 btn4 x    y    lh   rh   lh2  rh2  lh3  rh3
-joystick_remap=00db,0000,0001,0002,0004,0008,0010,0020,0040,0080,0100,0200,0400,0800,1000,2000,4000,8000
+joystick_remap=00db,0001,0001,0002,0004,0008,0010,0020,0040,0080,0100,0200,0400,0800,1000,2000,4000,8000
 
 ```
 
 To swap buttons `coin` and `btn4`
 ```
-joystick_remap=00db,0000,0001,0002,0004,0008,0010,0020,0040,0080,0100,0400,0200,0800,1000,2000,4000,8000
+joystick_remap=00db,0001,0001,0002,0004,0008,0010,0020,0040,0080,0100,0400,0200,0800,1000,2000,4000,8000
 ```
 
 To swap the DB9 joypads (or JAMMA players) under `[MIST]` or `[CORENAME]` add the setting:
